@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url(assets/fonts/InstrumentSans-VariableFont_wdth\,wght.ttf);
+}
+
+@theme {
+  --color-home: #858DA0;
+  --color-about: #706A76;
+  --color-experience: #485A5C;
+  --color-projects: #624C71;
+  --color-interests: #E99883;
+  --color-accent: #D9D9D9;
+}
+
+#root {
+  font-family: "Instrument Sans", sans-serif;
+  background-image: url(assets/images/bg-image.JPG);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+  max-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
