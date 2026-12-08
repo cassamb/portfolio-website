@@ -12,6 +12,22 @@
   --color-projects: #624C71;
   --color-interests: #E99883;
   --color-accent: #D9D9D9;
+
+  --animate-fadeIn: fadeIn 0.5s ease-out;
+
+  @keyframes fadeIn {
+    /* Starting point: fully opaque and pushed down on the screen */
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    /* Ending Point: Bring to fully opacity and set y position to neutral */
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+  }
 }
 
 #root {
