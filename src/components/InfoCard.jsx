@@ -6,7 +6,9 @@ const InfoCard = ({bgColor = "bg-home", textColor = "text-home"}) => {
     <aside id="info-card" onClick={(e) => e.stopPropagation()} className='flex w-1/2 rounded-3xl shadow font-medium transition-all duration-300 animate-fadeIn'>
         <section className={`w-1/3 flex flex-col justify-center items-center gap-4 p-8 rounded-l-3xl text-white ${bgColor}`}>
             <h3 className="text-xl">Cassidy Ambrose</h3>
-            <img className="w-20 h-20 rounded-full overflow-hidden object-cover mx-auto" src="src\assets\images\profile-image.JPG" alt="Profile Image" />
+            <div className="w-20 h-20 rounded-full overflow-hidden border-4 border-white">
+                <img className="w-full h-full object-cover" src="src\assets\images\profile-image.JPG" alt="Profile Image" />
+            </div>
             <h4 className="text-xs">Software Engineer | she/her</h4>
             <div className="flex justify-center gap-4">
                 <a href="https://github.com/cassamb" className="text-xl transition-all duration-300 hover:scale-90"><FaGithub/></a>
