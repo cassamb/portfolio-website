@@ -45,3 +45,23 @@
 p {
   line-height: 28px;
 }
+
+/* SCROLLBAR STYLING */
+*::-webkit-scrollbar {
+  width: 8px;
+  margin-left: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: var(--color-accent);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-about);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover { 
+  cursor: pointer;
+}

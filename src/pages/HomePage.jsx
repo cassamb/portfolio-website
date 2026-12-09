@@ -1,6 +1,6 @@
 const HomePage = () => {
   return (
-    <section className="flex justify-evenly items-center animate-fadeIn">
+    <section className="flex justify-evenly items-center my-auto animate-fadeIn">
       <div className="w-80 h-80 rounded-full overflow-hidden border-8 border-home">
         <img className="w-full h-full object-cover" src="src\assets\images\profile-image.JPG" alt="Profile Image" />
       </div>
