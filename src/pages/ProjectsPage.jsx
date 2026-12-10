@@ -3,11 +3,16 @@ import Badge from "../components/Badge"
 import { FaHtml5, FaReact, FaGitAlt, FaBootstrap, FaJava } from "react-icons/fa"
 import { SiVite, SiTailwindcss } from "react-icons/si"
 import { BiLogoJavascript, BiLogoTypescript} from "react-icons/bi"
+import { FaArrowRight } from "react-icons/fa6"
 
 const ProjectsPage = () => {
   return (
     <section className="flex flex-col justify-between h-full animate-fadeIn">
-      <h1 className="font-semibold text-3xl text-white text-center w-80 py-2 rounded-4xl bg-projects">PROJECTS</h1>
+      <div className="flex justify-between">
+        <h1 className="font-semibold text-3xl text-white text-center w-80 py-2 rounded-4xl bg-projects">PROJECTS</h1>
+        <a id="projects-link" href="https://github.com/cassamb" target="_blank" className="flex items-center gap-x-2 pr-2.5 font-bold text-projects">View All Projects <FaArrowRight/></a>
+      </div>
+      
       <div className="flex flex-col gap-y-10 h-5/6 pr-10 overflow-y-auto">
         <Card title={"Dictionary App"} description={"Web application enabling users to generate, search, and define any one-word input through the consumptions of several third-party APIs including the Random Words API and Free Dictionary API."} link={"https://github.com/cassamb/dictionary-app"}>
           <Badge icon={<FaReact/>} text={"React.js"} bgColor={"bg-white"} textColor={"text-projects"}/>

@@ -11,8 +11,8 @@ const InfoCard = ({bgColor = "bg-home", textColor = "text-home"}) => {
             </div>
             <h4 className="text-xs">Software Engineer | she/her</h4>
             <div className="flex justify-center gap-4">
-                <a href="https://github.com/cassamb" className="text-xl transition-all duration-300 hover:scale-90"><FaGithub/></a>
-                <a href="http://www.linkedin.com/in/cassamb999" className="text-xl transition-all duration-300 hover:scale-90"><FaLinkedin/></a>
+                <a href="https://github.com/cassamb" target="_blank" className="text-xl transition-all duration-300 hover:scale-90"><FaGithub/></a>
+                <a href="http://www.linkedin.com/in/cassamb999" target="_blank" className="text-xl transition-all duration-300 hover:scale-90"><FaLinkedin/></a>
             </div>
         </section>
         <section className="w-2/3 flex flex-col gap-4 p-8 rounded-r-3xl text-sm bg-white">
