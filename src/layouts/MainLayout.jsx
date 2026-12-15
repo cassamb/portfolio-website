@@ -1,15 +1,16 @@
-import { Outlet } from "react-router-dom";
+import MainContainer from "../components/MainContainer";
 import Navbar from "../components/Navbar";
+import { Outlet } from "react-router-dom";
 
 const MainLayout = () => {
   return (
     <>
-      <div className="flex flex-col justify-between w-8/9 h-9/10 max-h-full my-auto p-12 rounded-4xl bg-white">
+      <MainContainer>
         <Navbar/>
-        <main className="flex flex-col h-6/7">
+        <section className="flex flex-col h-6/7">
           <Outlet/>
-        </main>
-      </div>
+        </section>
+      </MainContainer>
     </>
   )
 }

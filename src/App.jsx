@@ -1,9 +1,11 @@
 import MainLayout from "./layouts/MainLayout";
+import GalleryLayout from "./layouts/GalleryLayout";
 import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ExperiencePage from "./pages/ExperiencePage";
 import ProjectsPage from "./pages/ProjectsPage";
 import InterestsPage from "./pages/InterestsPage";
+import GalleryPage from "./pages/GalleryPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import { RouterProvider } from "react-router-dom"
 import { createBrowserRouter } from "react-router-dom"
@@ -20,6 +22,13 @@ function App() {
         { path: "/projects", element: <ProjectsPage/>},
         { path: "/interests", element: <InterestsPage/>},
         { path: "*", element: <NotFoundPage/>},
+      ],
+    }, 
+    {
+      path: "/gallery",
+      element: <GalleryLayout/>,
+      children: [
+        { path: "", element: <GalleryPage/> },
       ],
     }
   ]);
