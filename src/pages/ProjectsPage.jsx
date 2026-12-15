@@ -10,7 +10,7 @@ const ProjectsPage = () => {
     <section className="flex flex-col justify-between h-full animate-fadeIn">
       <div className="flex justify-between">
         <h1 className="font-semibold text-3xl text-white text-center w-80 py-2 rounded-4xl bg-projects">PROJECTS</h1>
-        <a id="projects-link" href="https://github.com/cassamb" target="_blank" className="flex items-center gap-x-2 pr-2.5 font-bold text-projects">View All Projects <FaArrowRight/></a>
+        <a id="projects-link" href="https://github.com/cassamb" target="_blank" className="flex items-center gap-x-2 pr-0.75 font-bold text-projects">View All Projects <FaArrowRight/></a>
       </div>
       
       <div className="flex flex-col gap-y-10 h-5/6 pr-10 overflow-y-auto">

@@ -1,17 +1,13 @@
-a#projects-link svg, a#main-site-link svg, a.interests-link svg {
+a#projects-link svg, a#main-site-link svg, a.interests-link svg, #home-link svg {
     transition: all 0.3s ease;
 }
 
-a#projects-link:hover svg {
-    transform: translateX(10px);
-}
-
-a#main-site-link:hover svg {
-    transform: translateX(-10px);
-}
-
-a.interests-link:hover svg {
+a#projects-link:hover svg, a.interests-link:hover svg{
     transform: translateX(5px);
+}
+
+a#main-site-link:hover svg, #home-link:hover svg {
+    transform: translateX(-5px);
 }
 
 #gallery::-webkit-scrollbar-track {
