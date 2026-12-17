@@ -11,7 +11,7 @@ const Navbar = () => {
   const location = useLocation();
   
   const mobileOverlayClass = "fixed bg-black/50 min-h-screen z-9 w-screen flex justify-center items-center top-0";
-  const mobileMenuClass = "fixed rounded-l-3xl overflow-y-hidden z-10 top-0 w-1/2 min-h-screen flex flex-col pt-30 bg-white transition-all duration-450 ease-in";
+  const mobileMenuClass = "fixed rounded-l-3xl overflow-y-hidden z-10 top-0 w-1/2 min-h-screen flex flex-col pt-30 bg-white transition-all duration-350 ease-in-out";
   const mobileLinkClass = "block w-full pl-8 py-4 text-sm font-semibold border-l-4 hover:scale-90";
   const baseLinkClass = "w-1/5 border-b-4";
 

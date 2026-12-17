@@ -8,11 +8,11 @@ const MainLayout = () => {
     <>
       <MainContainer>
         <Navbar/>
-        <section className="flex flex-col h-6/7">
+        <section className="flex flex-col h-8/9 lg:h-6/7">
           <Outlet/>
         </section>
       </MainContainer>
-      <footer className="absolute bottom-3 flex items-center gap-x-2 text-xs text-about font-medium"><IoMdFlower/>Designed & Built by Cassidy Ambrose<IoMdFlower/></footer>
+      <footer><IoMdFlower/>Designed & Built by Cassidy Ambrose<IoMdFlower/></footer>
     </>
   )
 }
