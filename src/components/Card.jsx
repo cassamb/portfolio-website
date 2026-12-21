@@ -11,18 +11,18 @@ const Card = ({children, title, icon, description, link, isVertical = false, ali
         <p>{description}</p>
         {children}
       </div>
-    ) : (
-      <div className={`flex flex-col justify-center gap-y-3.5 w-8/9 rounded-4xl p-8 text-white bg-projects animate-fadeIn ${alignment}`}>
-        <div className="flex items-center justify-between pb-2 border-b-2 border-projects-dark">
-            <h3 className="flex gap-2.5 items-center text-xl font-semibold"><FaRegFolder className="text-2xl"/>{title}</h3>
-            <a href={link} target="_blank" className="text-2xl transition-all duration-300 hover:scale-90"><FaGithub/></a>
+      ) : (
+        <div className={`flex flex-col justify-center gap-y-3.5 rounded-3xl p-6 text-white bg-projects animate-fadeIn ${alignment} lg:w-8/9 lg:rounded-4xl lg:p-8`}>
+          <div className="flex items-center justify-between pb-2 border-b-2 border-projects-dark">
+            <h3 className="flex items-center font-semibold md:gap-x-2.5 lg:text-xl"><FaRegFolder className="hidden md:inline text-2xl"/>{title}</h3>
+            <a href={link} target="_blank" className="text-lg hover:scale-90 lg:text-2xl"><FaGithub/></a>
+          </div>
+          <p className="text-sm text-accent lg:text-base">{description}</p>
+          <div className="flex overflow-x-auto gap-x-3.5">
+            {children} 
+          </div>
         </div>
-        <p className="text-accent">{description}</p>
-        <div className="flex gap-x-3.5">
-          {children} 
-        </div>
-      </div>
-    )
+      )
     }
     </>
     
