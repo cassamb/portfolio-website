@@ -5,10 +5,10 @@ const Card = ({children, title, icon, description, link, isVertical = false, ali
   return (
     <>
     { isVertical == true ? (
-      <div className={`flex flex-col justify-between gap-y-3.5 w-3/10 rounded-4xl p-8 pt-6 text-white bg-interests animate-fadeIn transition-all duration-200 hover:-translate-y-2`}>
-        <h3 className="flex gap-2.5 border-b-2 border-interests-dark items-center leading-10 text-xl font-semibold">{title}</h3>
-        <div className="flex justify-center items-center self-center w-15 h-15 rounded-full text-3xl text-interests bg-white">{icon}</div>
-        <p>{description}</p>
+      <div className={`flex flex-col justify-between gap-y-3.5 rounded-3xl p-6 text-white bg-interests animate-fadeIn transition-all duration-200 hover:-translate-y-2 md:w-7/25 lg:w-3/10 lg:rounded-4xl lg:p-8`}>
+        <h3 className="flex border-b-2 border-interests-dark items-center pb-1.5 text-sm font-semibold lg:text-lg xl:text-xl">{title}</h3>
+        <div className="flex justify-center self-center p-3 rounded-full text-xl text-interests bg-white lg:text-2xl xl:p-4 xl:text-3xl">{icon}</div>
+        <p className="text-sm lg:text-base xl:text-lg">{description}</p>
         {children}
       </div>
       ) : (
