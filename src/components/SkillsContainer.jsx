@@ -1,5 +1,5 @@
 import Badge from "./Badge"
-import { FaHtml5, FaPython, FaJava, FaReact, FaGitAlt, FaBootstrap, FaSass, FaNodeJs, FaFigma, FaWindows, FaUnity } from "react-icons/fa"
+import { FaHtml5, FaPython, FaJava, FaReact, FaGitAlt, FaGithub, FaBootstrap, FaSass, FaNodeJs, FaFigma, FaWindows, FaUnity } from "react-icons/fa"
 import { IoLogoCss3} from "react-icons/io5"
 import { SiCplusplus, SiLuau, SiVite, SiTailwindcss, SiVitest, SiChartdotjs, SiJson, SiFastapi, SiPostman, SiPhp, SiPostgresql, SiPrisma, SiExpress, SiEclipseide, SiIntellijidea, SiGooglecolab, SiJupyter, SiPycharm } from "react-icons/si"
 import { TbBrandCSharp, TbBrandAdobeIllustrator, TbBrandAdobePhotoshop, TbBrandAdobeIndesign } from "react-icons/tb"
@@ -31,11 +31,12 @@ const SkillsContainer = () => {
             <ul className={listClass}>
                 <Badge icon={<FaReact/>} text={"React.js"}/>
                 <Badge icon={<SiVite/>} text={"Vite"}/>
-                <Badge icon={<SiTailwindcss/>} text={"TailwindCSS"}/>
                 <Badge icon={<FaGitAlt/>} text={"Git"}/>
+                <Badge icon={<FaGithub/>} text={"Github"}/>
+                <Badge icon={<SiTailwindcss/>} text={"TailwindCSS"}/>
+                <Badge icon={<FaBootstrap/>} text={"Bootstrap"}/>
                 <Badge icon={<SiChartdotjs/>} text={"Chart.js"}/>
                 <Badge icon={<SiVitest/>} text={"Vitest"}/>
-                <Badge icon={<FaBootstrap/>} text={"Bootstrap"}/>
                 <Badge icon={<FaSass/>} text={"Sass"}/>
             </ul>
         </section>

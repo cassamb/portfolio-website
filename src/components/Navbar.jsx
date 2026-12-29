@@ -16,26 +16,36 @@ const Navbar = () => {
   const baseLinkClass = "w-1/5 border-b-4 hover:scale-90";
 
   const updateTheme = () => {
+    let favicon = document.getElementById("favicon");
+
     switch (location.pathname) {
       case "/about":
         setBgColor("bg-about");
         setTextColor("text-about");
+        favicon.href = "/favicon-about.ico";
         break;
       case "/experience":
         setBgColor("bg-experience");
         setTextColor("text-experience");
+        favicon.href = "/favicon-experience.ico";
         break;
       case "/projects":
         setBgColor("bg-projects");
         setTextColor("text-projects");
+        favicon.href = "/favicon-projects.ico";
         break;
       case "/interests":
         setBgColor("bg-interests");
         setTextColor("text-interests");
+        favicon.href = "/favicon-interests.ico";
+        break;
+      case "/gallery":
+        favicon.href = "/favicon-interests.ico";
         break;
       default:
         setBgColor("bg-home");
         setTextColor("text-home");
+        favicon.href = "/favicon-home.ico";
         break;
     }
   }

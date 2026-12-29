@@ -3,14 +3,14 @@ import { IoMdFlower } from "react-icons/io";
 
 const InfoCard = ({bgColor = "bg-home", textColor = "text-home"}) => {
   return (
-    <aside onClick={(e) => e.stopPropagation()} className='flex flex-col w-7/10 min-w-2xs max-w-xs rounded-3xl shadow font-medium md:w-1/2 lg:flex-row lg:min-w-3xl'>
-        <header className={`flex flex-col justify-center items-center gap-4 p-7 rounded-t-3xl text-white ${bgColor} md:p-8 lg:w-1/3 lg:rounded-l-3xl lg:rounded-r-none`}>
-            <h3 className="text-lg md:text-xl">Cassidy Ambrose</h3>
-            <div className="w-20 h-20 rounded-full overflow-hidden border-4 border-white">
+    <article onClick={(e) => e.stopPropagation()} className='flex flex-col w-7/10 min-w-2xs max-w-xs rounded-3xl shadow font-medium md:w-1/2 lg:flex-row lg:min-w-3xl'>
+        <header className={`flex flex-col justify-center items-center gap-4 p-7 rounded-t-3xl text-white ${bgColor} md:p-8 lg:w-2/5 lg:rounded-l-3xl lg:rounded-r-none`}>
+            <h3 className="text-lg lg:text-xl">Cassidy Ambrose</h3>
+            <div className="w-20 h-20 rounded-full overflow-hidden border-4 border-white lg:w-25 lg:h-25">
                 <img className="w-full h-full object-cover" src="src\assets\images\profile-image.JPG" alt="Profile Image" />
             </div>
-            <small className="text-xs font-medium md:text-sm">Software Engineer | she/her</small>
-            <div className="flex justify-center gap-4 text-xl">
+            <small className="text-xs font-medium lg:text-sm">Software Engineer | she/her</small>
+            <div className="flex justify-center gap-4 text-xl lg:text-2xl">
                 <a href="https://github.com/cassamb" target="_blank" className="hover:scale-90"><FaGithub/></a>
                 <a href="http://www.linkedin.com/in/cassamb999" target="_blank" className="hover:scale-90"><FaLinkedin/></a>
             </div>
@@ -33,7 +33,7 @@ const InfoCard = ({bgColor = "bg-home", textColor = "text-home"}) => {
                 </div>
             </div>
         </section>
-    </aside>
+    </article>
   )
 }
 
