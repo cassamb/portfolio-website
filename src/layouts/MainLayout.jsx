@@ -1,4 +1,3 @@
-import MainContainer from "../components/MainContainer";
 import Navbar from "../components/Navbar";
 import { Outlet } from "react-router-dom";
 import { IoMdFlower } from "react-icons/io";
@@ -6,12 +5,12 @@ import { IoMdFlower } from "react-icons/io";
 const MainLayout = () => {
   return (
     <>
-      <MainContainer>
+      <main className="bg-white gap-y-6">
         <Navbar/>
-        <section className="flex flex-col h-8/9 lg:h-6/7">
+        <section className="flex flex-col gap-y-6 h-9/10 lg:h-6/7 xl:h-9/10">
           <Outlet/>
         </section>
-      </MainContainer>
+      </main>
       <footer><IoMdFlower/>Designed & Built by Cassidy Ambrose<IoMdFlower/></footer>
     </>
   )

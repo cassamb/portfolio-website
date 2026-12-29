@@ -4,11 +4,9 @@ import JobDescription from "../components/JobDescription";
 
 const ExperiencePage = () => {
   const [activeTab, setActiveTab] = useState("srcg");
-  const mobileLinkClass = "w-1/2 pb-3 text-center border-b-4";
-  const linkClass = "lg:w-full lg:h-12 lg:text-left lg:border-b-0 lg:border-r-4 hover:scale-90";
 
   const listClass = "grid grid-cols-12 pl-4 text-sm leading-6 sm:grid-cols-15 md:grid-cols-20 md:text-base lg:grid-cols-25 xl:grid-cols-30 2xl:grid-cols-35";
-  const bulletClass = "col-span-1 mt-1.25 text-experience";
+  const bulletClass = "col-span-1 mt-1.25 text-experience md:mt-1";
   const itemClass = "col-span-11 sm:col-span-14 md:col-span-19 lg:col-span-24 xl:col-span-29 2xl:col-span-34"
 
   const updateActiveTab = (e) => {
@@ -25,17 +23,17 @@ const ExperiencePage = () => {
   };
 
   return (
-    <section className="page-content">
-      <h1 className="w-full font-semibold text-xl py-2 text-center self-center rounded-4xl text-white bg-experience md:text-2xl md:w-70 md:self-start lg:w-80 xl:text-3xl xl:py-2.25">EXPERIENCE</h1>
+    <>
+      <h1 className="bg-experience main-heading">EXPERIENCE</h1>
 
-      <div className="flex flex-col gap-y-6 overflow-y-auto lg:flex-row lg:gap-x-10 lg:h-5/6">
+      <section className="flex flex-col gap-y-6 overflow-y-auto lg:flex-row lg:gap-x-10 lg:h-5/6">
         <nav className="flex flex-row text-sm border-b border-accent lg:w-1/9 lg:flex-col lg:border-b-0 lg:border-r xl:1/10">
-          <button id="srcg" onClick={updateActiveTab} className={`font-semibold ${mobileLinkClass} ${linkClass} border-experience`}>SRCG</button>
-          <button id="code-ninjas" onClick={updateActiveTab} className={`font-semibold ${mobileLinkClass} ${linkClass} border-white hover:border-experience`}>Code Ninjas</button>
+          <button id="srcg" onClick={updateActiveTab} className="border-experience hover:scale-90">SRCG</button>
+          <button id="code-ninjas" onClick={updateActiveTab} className="border-white hover:border-experience hover:scale-90">Code Ninjas</button>
         </nav>
 
         {activeTab == "srcg" &&
-          <section className="flex flex-col gap-y-6 overflow-y-auto lg:grow lg:gap-y-8 lg:pr-8 lg:w-4/5">
+          <ul className="flex flex-col gap-y-6 overflow-y-auto lg:grow lg:gap-y-8 lg:pr-8 lg:w-4/5 animate-fadeIn">
             <JobDescription role={"Full-Stack Software Engineer"} company={"Sentinel Risk Compliance Group"} website={"https://sentinelriskcg.com/"} duration={"MAY 2026 - JULY 2026"}>
               <ul className={listClass}>
                 <IoMdFlower className={bulletClass}/><li className={itemClass}>Designed the decoupled frontend-backend architecture for the RiskNavigator™ compliance application.</li>
@@ -49,10 +47,10 @@ const ExperiencePage = () => {
                 <IoMdFlower className={bulletClass}/><li className={itemClass}>Monitored prototypes' behavior across devices, debugged source code, validated business logic, and provided additional UX feedback.</li>
               </ul>
             </JobDescription>
-          </section>}
+          </ul>}
 
         {activeTab == "code-ninjas" &&
-          <section className="flex flex-col gap-y-6 overflow-y-auto lg:grow lg:gap-y-8 lg:pr-8 lg:w-4/5">
+          <ul className="flex flex-col gap-y-6 overflow-y-auto lg:grow lg:gap-y-8 lg:pr-8 lg:w-4/5 animate-fadeIn">
             <JobDescription role={"Lead Instructor (Sensei)"} company={"Code Ninjas"} website={"https://www.codeninjas.com/fl-fort-lauderdale"} duration={"MAY 2022 - DECEMBER 2022"}>
               <ul className={listClass}>
                 <IoMdFlower className={bulletClass}/><li className={itemClass}>Collaborated with upper management to monitor student progress, oversee the duties of subordinates, curate weekly lesson plans for seasonal coding workshops, design infographics and presentations for special event promotions.</li>
@@ -66,9 +64,9 @@ const ExperiencePage = () => {
                 <IoMdFlower className={bulletClass}/><li className={itemClass}>Performed code reviews with fellow instructors to master content and identify learning gaps within the base curriculum.</li>
               </ul>
             </JobDescription>
-          </section>}
-      </div>
-    </section>
+          </ul>}
+      </section>
+    </>
   )
 }
 

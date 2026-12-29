@@ -1,19 +1,51 @@
-a#projects-link svg, a#main-site-link svg, a.interests-link svg, #home-link svg {
-    transition: all 0.3s ease;
+/* COMPONENTS */
+.badge {
+  display: flex;
+  align-items: center;
+  column-gap: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 500;
 }
 
-a#projects-link:hover svg, a.interests-link:hover svg{
-    transform: translateX(5px);
+ul.tech-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
 }
 
-a#main-site-link:hover svg, #home-link:hover svg {
-    transform: translateX(-5px);
+ul.tech-list li {
+  display: flex;
+  align-items: center;
+  column-gap: 0.25rem;
 }
 
+/* GALLERY */
 #gallery::-webkit-scrollbar-track {
-    background-color: #fff;
+  background-color: #fff;
 }
 
 #gallery::-webkit-scrollbar-thumb {
-    background-color: var(--color-interests-light);
+  background-color: var(--color-interests-light);
+}
+
+/* SVGs */
+a#projects-link:hover svg, a.interests-link:hover svg{
+  transform: translateX(5px);
+}
+
+a#main-site-link:hover svg, #home-link:hover svg {
+  transform: translateX(-5px);
+}
+
+/* RESPONSIVE BEHAVIOR */
+@media screen and (width >= 64rem) { /* lg: 1024px */
+  .badge {
+    font-size: 0.875rem;
+  }
+
+  a.interests-link {
+    column-gap: 0.5rem;
+    height: 2rem;
+    font-size: 0.875rem;
+  }
 }
